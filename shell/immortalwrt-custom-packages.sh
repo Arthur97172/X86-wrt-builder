@@ -1,5 +1,5 @@
 #!/bin/bash
-# 24.10.x 第三方插件配置 (IPK 格式) - x86-64 专用
+# 24.10.x 第三方插件配置 (IPK 格式) - x86_64 专用
 # 启用第三方插件时取消对应注释
 
 # adguardhome广告拦截 (adguardhome)
@@ -71,6 +71,9 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-substore luci-i18n-substore-zh-cn"
 
 # tailscaleVPN代理 (tailscale)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES tailscale luci-app-tailscale luci-i18n-tailscale-zh-cn"
+
+# Wireguard VPN控制面板 (wireguard)
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-proto-wireguard qrencode"
 
 # tasks任务管理 (tasks)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-tasks luci-i18n-tasks-zh-cn"
