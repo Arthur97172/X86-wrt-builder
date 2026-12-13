@@ -184,6 +184,9 @@ PACKAGES="$PACKAGES luci-i18n-upnp-zh-cn"
 PACKAGES="$PACKAGES luci-app-ttyd"
 #PACKAGES="$PACKAGES luci-app-cifs-mount"
 
+#无线mesh依赖
+PACKAGES="$PACKAGES batctl-default kmod-batman-adv dawn luci-proto-batman-adv socat iw"
+
 # SFTP 支持
 #PACKAGES="$PACKAGES openssh-sftp-server"
 PACKAGES="$PACKAGES coreutils"
