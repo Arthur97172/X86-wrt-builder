@@ -38,6 +38,9 @@ PACKAGES="$PACKAGES kmod-8139cp kmod-8139too kmod-e1000e kmod-i40e kmod-igb kmod
 # [Realtek 网卡驱动]
 PACKAGES="$PACKAGES kmod-r8101 kmod-r8125 kmod-r8126 kmod-r8168 kmod-r8169 kmod-tulip"
 
+#无线mesh依赖
+PACKAGES="$PACKAGES batctl-default kmod-batman-adv dawn luci-proto-batman-adv socat iw"
+
 # [USB / HID / 其他硬件]
 PACKAGES="$PACKAGES kmod-usb-hid kmod-usb-net kmod-usb-net-asix kmod-usb-net-asix-ax88179 kmod-usb-core kmod-usb3 kmod-usb2 kmod-brcmfmac kmod-brcmsmac brcmfmac-firmware-usb"
 
