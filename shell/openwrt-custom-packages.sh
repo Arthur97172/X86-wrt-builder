@@ -29,9 +29,6 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-corestatus luci-i18n-corestatus-zh-cn
 # daede代理面板 (daede)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES dae daed luci-app-daede"
 
-# dashboard首页 (dashboard)
-#CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-dashboard luci-i18n-dashboard-zh-cn"
-
 #动态DNS
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES ddns-scripts-cloudflare luci-app-ddns luci-i18n-ddns-zh-cn"
 
@@ -80,6 +77,9 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-smartnetpilot luci-i18n-smartnetpilot
 
 # Substore 订阅管理 (substore)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-substore luci-i18n-substore-zh-cn"
+
+# sysdashboard首页 (sysdashboard)
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-sysdashboard luci-i18n-sysdashboard-zh-cn"
 
 # tailscale虚拟组网 (tailscale)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-tailscale luci-i18n-tailscale-zh-cn"
