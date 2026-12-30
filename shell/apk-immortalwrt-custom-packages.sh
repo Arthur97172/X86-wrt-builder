@@ -81,6 +81,9 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-substore luci-i18n-substore-zh-cn"
 # sysdashboard首页 (sysdashboard)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-sysdashboard luci-i18n-sysdashboard-zh-cn"
 
+# wifimgr WiFi管家 (wifimgr)
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-wifimgr luci-i18n-wifimgr-zh-cn"
+
 # Wireguard VPN控制面板 (wireguard)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-proto-wireguard qrencode"
 
